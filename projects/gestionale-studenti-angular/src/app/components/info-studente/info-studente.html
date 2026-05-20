@@ -1,0 +1,40 @@
+<div class="info-studente">
+    <h3>Informazioni Studente</h3>
+    <!-- <div>
+        <div class="info-row">
+            <p>Età</p>
+            <p><strong>{{eta}} anni</strong></p>
+        </div>
+        <div class="info-row">
+            <p>Corso di studi</p>
+            <p><strong>{{corso}}</strong></p>
+        </div>
+        <div class="info-row">
+            <p>Codice classe</p>
+            <p><strong>{{codiceClasse}}</strong></p>
+        </div>
+        <div class="info-row">
+            <p>Data iscrizione</p>
+            <p><strong>{{dataIscrizione | date:"dd/MM/yyyy"}}</strong></p>
+        </div>
+    </div> -->
+    <div>
+        @for (elemento of infoStudenteArray; track elemento.label) {
+        <div class="info-row">
+            <p>{{ elemento.label }}</p>
+
+            <p>
+                <strong>
+                    @if (elemento.isDate) {
+                    {{ elemento.value | date:"dd/MM/yyyy" }}
+                    } @else {
+                    {{ elemento.value }}
+                    }
+                </strong>
+            </p>
+        </div>
+        }
+    </div>
+
+
+</div>

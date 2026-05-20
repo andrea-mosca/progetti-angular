@@ -1,0 +1,38 @@
+.ulteriori-info-studente{
+    background-color: white;
+    border: 1px dashed orange;
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+}
+.percentuale{
+    font-size: xx-large;
+    font-weight: bold;
+}
+.barra-container{
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: lightgray;
+}
+.barra-percentuale{
+    background-color: green;
+    height: 10px;
+    border-radius: 5px;
+}
+.note-text{
+    padding: 1rem;
+}
+.note-breve{
+    color: green;
+}
+.note-media{
+    color: orange;
+}
+.note-lunga{
+    color: red;
+}
+
+.storico-row{
+    background-color: rgb(224, 237, 241);
+    padding: 0.3rem 1rem;
+    border-radius: 5px;
+}

@@ -1,0 +1,14 @@
+button{
+
+    margin-top: 0.5rem;
+}
+label{
+    font-weight: bold;
+}
+textarea{
+    border-radius: 5px;
+    border: 2px solid #b5d1da;
+    display: block;
+    width: 80%;
+    min-height: 80px;
+}

@@ -1,0 +1,39 @@
+<div class="card-film" [class]="linguaColore" appCardEffect>
+    <div class="img-wrapper">
+
+        <img [src]="film.img" [alt]="film.titolo">
+        <span [class]="film.lingua | badgeLingua" class="badge">
+
+            @switch(film.lingua){
+            @case ("it"){
+            Italiano
+            }
+            @case ("en"){
+            Inglese
+            }
+            @default {
+            Originale(sub)
+            }
+            }
+        </span>
+    </div>
+    <h3>{{film.titolo}}</h3>
+    <div class="card-description">
+        <p><strong>🕑Durata: </strong>{{film.minuti | durataFilm}}</p>
+        <p><strong>⭐️Valutazione: </strong>{{film.rating}}</p>
+        @if (emailAcquisto) {
+        <div class="badge-acquisto">
+            acquistato da {{ emailAcquisto }}
+        </div>
+        }
+    </div>
+    <div class="btn-section">
+        <button type="button" class="btn" [class]="film.lingua | badgeLingua" (click)="dettaglioFilm()">
+            Mostra descrizione
+        </button>
+        <button type="button" class="btn acquista" (click)="apriModale()">
+            Acquista
+        </button>
+    </div>
+
+</div>

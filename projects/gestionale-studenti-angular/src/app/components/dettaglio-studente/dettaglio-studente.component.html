@@ -1,0 +1,10 @@
+<button class="btn-blue" (click)="tornaLista()">← Torna alla lista studenti</button>
+@if (studente) {
+<div class="utente-page">
+    <app-banner-utente [studente]="studente"></app-banner-utente>
+    <app-info-studente [studente]="studente"></app-info-studente>
+    <app-ulteriori-info-studente [studente]="studente"></app-ulteriori-info-studente>
+    <app-valutazioni-studente [valutazioni]="studente.valutazioni"></app-valutazioni-studente>
+</div>
+<app-footer-studente></app-footer-studente>
+}

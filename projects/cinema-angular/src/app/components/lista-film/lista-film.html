@@ -1,0 +1,13 @@
+<div class="lista-film">
+
+    @for(film of films; track film.titolo){
+    <app-card-film [film]="film" [aperto]="filmAperto === film" (seleziona)="toggleFilm(film)"
+        (acquista)="acquista.emit($event)" [emailAcquisto]="acquisti.get(film.id)"></app-card-film>
+    @if (filmAperto === film) {
+    <div class="descrizione-film">
+        <h3>{{film.titolo}}</h3>
+        <p>{{ film.descrizione }}</p>
+    </div>
+    }
+    }
+</div>

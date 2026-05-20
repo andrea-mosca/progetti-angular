@@ -1,0 +1,41 @@
+<div>
+    <button type="button" (click)="tornaLista()" class="btn btn-lista">← Torna alla lista</button>
+
+    @if (film){
+
+    <div class="card-film" [class]="linguaColore">
+        <div class="img-wrapper">
+            <img [src]="film.img" [alt]="film.titolo">
+            <span [class]="film.lingua | badgeLingua" class="badge">
+
+                @switch(film.lingua){
+                @case ("it"){
+                Italiano
+                }
+                @case ("en"){
+                Inglese
+                }
+                @default {
+                Originale(sub)
+                }
+                }
+            </span>
+        </div>
+        <div class="card-description">
+            <h3>{{film.titolo}}</h3>
+            <p><strong>Durata: </strong>{{film.minuti | durataFilm}} 🕑</p>
+            <p><strong>Valutazione: </strong>{{film.rating}}/10 ⭐️</p>
+            <p><strong>Descrizione:</strong></p>
+            <p>{{film.descrizione}}</p>
+            <button class="btn acquista" type="button" (click)="apriModale(film)">Acquista</button>
+            @if (filmSelezionato){
+            <app-acquisto-modale [film]="filmSelezionato" (chiudi)="chiudiModale()"></app-acquisto-modale>
+            }
+        </div>
+    </div>
+
+
+    } @else{
+    <p>errore</p>
+    }
+</div>

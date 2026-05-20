@@ -1,0 +1,21 @@
+<div class="container">
+    <h1>Elenco studenti</h1>
+    <div class="studenti-container">
+        @if (studenti$ | async; as studenti) {
+        @for (studente of studenti; track studente.id){
+        <div class="studente-badge" (click)="dettaglioStudente(studente.id)">
+            <div>
+                <h2>{{studente.nome}} {{studente.cognome}}</h2>
+                <p><strong>Corso studi: </strong>{{studente.corsoStudi}}</p>
+                <p><strong>Codice classe: </strong>{{studente.codiceClasse}}</p>
+            </div>
+            <div><strong>Presenze:</strong>
+                <div class="presenza" [style]="studente.presenza | percentualeColore">{{studente.presenza}}%</div>
+            </div>
+        </div>
+        }
+        } @else {
+        <p>nessuno studente</p>
+        }
+    </div>
+</div>

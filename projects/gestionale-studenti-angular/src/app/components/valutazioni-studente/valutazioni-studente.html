@@ -1,0 +1,51 @@
+<div class="valutazioni-studente">
+    <h3>Valutazioni</h3>
+    <div>
+        <!-- <div class="valutazioni-row">
+            <p>Strutture dati</p>
+            <div class="votazioni">
+                <p>{{valutazioneStrutturaDati | votoToPercentuale}}</p>
+                <p><strong>{{valutazioneStrutturaDati}}/10</strong></p>
+            </div>
+        </div>
+        <div class="valutazioni-row">
+            <p>Algoritmi</p>
+            <div class="votazioni">
+                <p>{{valutazioneAlgoritmi | votoToPercentuale}}</p>
+                <p><strong>{{valutazioneAlgoritmi}}/10</strong></p>
+            </div>
+        </div>
+        <div class="valutazioni-row">
+            <p>User Interface</p>
+            <div class="votazioni">
+                <p>{{valutazioneUserInterface | votoToPercentuale}}</p>
+                <p><strong>{{valutazioneUserInterface}}/10</strong></p>
+            </div>
+        </div>
+        <div class="valutazioni-row">
+            <p>Sviluppo Web</p>
+            <div class="votazioni">
+                <p>{{valutazioneSviluppoWeb | votoToPercentuale}}</p>
+                <p><strong>{{valutazioneSviluppoWeb}}/10</strong></p>
+            </div>
+        </div>
+        <div class="valutazioni-row">
+            <p>Sicurezza</p>
+            <div class="votazioni">
+                <p>{{valutazioneSicurezza | votoToPercentuale}}</p>
+                <p><strong>{{valutazioneSicurezza}}/10</strong></p>
+            </div>
+        </div> -->
+
+        @for(valutazione of valutazioni; track valutazione.argomento) {
+        <div class="valutazioni-row">
+            <p>{{valutazione.argomento}}</p>
+            <div class="votazioni">
+                <p>{{valutazione.valutazione | votoToPercentuale}}</p>
+                <p><strong>{{valutazione.valutazione}}</strong></p>
+            </div>
+        </div>
+        }
+    </div>
+
+</div>

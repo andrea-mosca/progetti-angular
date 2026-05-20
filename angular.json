@@ -2,31 +2,30 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": false
   },
   "newProjectRoot": "projects",
   "projects": {
-    "attivita32": {
+    "cinema-angular": {
       "projectType": "application",
       "schematics": {},
-      "root": "",
-      "sourceRoot": "src",
+      "root": "projects/cinema-angular",
+      "sourceRoot": "projects/cinema-angular/src",
       "prefix": "app",
       "architect": {
         "build": {
           "builder": "@angular/build:application",
           "options": {
-            "browser": "src/main.ts",
-            "tsConfig": "tsconfig.app.json",
+            "browser": "projects/cinema-angular/src/main.ts",
+            "tsConfig": "projects/cinema-angular/tsconfig.app.json",
             "assets": [
               {
                 "glob": "**/*",
-                "input": "public"
+                "input": "projects/cinema-angular/public"
               }
             ],
-            "styles": [
-              "src/styles.css"
-            ]
+            "styles": ["projects/cinema-angular/src/styles.css"]
           },
           "configurations": {
             "production": {
@@ -56,10 +55,71 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "attivita32:build:production"
+              "buildTarget": "cinema-angular:build:production"
             },
             "development": {
-              "buildTarget": "attivita32:build:development"
+              "buildTarget": "cinema-angular:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test"
+        }
+      }
+    },
+    "gestionale-studenti-angular": {
+      "projectType": "application",
+      "schematics": {},
+      "root": "projects/gestionale-studenti-angular",
+      "sourceRoot": "projects/gestionale-studenti-angular/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "projects/gestionale-studenti-angular/src/main.ts",
+            "tsConfig": "projects/gestionale-studenti-angular/tsconfig.app.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "projects/gestionale-studenti-angular/public"
+              }
+            ],
+            "styles": ["projects/gestionale-studenti-angular/src/styles.css"]
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "500kB",
+                  "maximumError": "1MB"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "4kB",
+                  "maximumError": "8kB"
+                }
+              ],
+              "outputHashing": "all"
+            },
+            "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {
+            "production": {
+              "buildTarget": "gestionale-studenti-angular:build:production"
+            },
+            "development": {
+              "buildTarget": "gestionale-studenti-angular:build:development"
             }
           },
           "defaultConfiguration": "development"

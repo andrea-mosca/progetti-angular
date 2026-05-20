@@ -1,0 +1,123 @@
+<div class="container-form">
+    <form [formGroup]="form" (ngSubmit)="registra()">
+        <h2>Registrati</h2>
+        <div class="form-control">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" formControlName="nome" />
+        </div>
+        @if(
+        form.get('nome')?.touched &&
+        form.get('nome')?.invalid
+        ){
+        <p class="error">
+
+            @if(form.get('nome')?.errors?.['required']){
+            Il nome è obbligatorio.
+            }
+
+        </p>
+        }
+
+        <div class="form-control">
+            <label for="cognome">Cognome</label>
+            <input type="text" id="cognome" formControlName="cognome" />
+        </div>
+        @if(
+        form.get('cognome')?.touched &&
+        form.get('cognome')?.invalid
+        ){
+        <p class="error">
+
+            @if(form.get('cognome')?.errors?.['required']){
+            Il cognome è obbligatorio.
+            }
+
+        </p>
+        }
+
+        <div class="form-control">
+            <label for="email">Email</label>
+            <input type="email" id="email" formControlName="email" />
+        </div>
+        @if(
+        form.get('email')?.touched &&
+        form.get('email')?.invalid
+        ){
+        <p class="error">
+
+            @if(form.get('email')?.errors?.['required']){
+            Email obbligatoria.
+            }
+
+            @if(form.get('email')?.errors?.['email']){
+            Utilizza il formato nome@dominio.estensione
+            }
+
+        </p>
+        }
+
+        <div class="form-control">
+            <label for="corso">Corso di studi</label>
+            <input type="text" id="corso" formControlName="corso" />
+        </div>
+        @if(
+        form.get('corso')?.touched &&
+        form.get('corso')?.invalid
+        ){
+        <p class="error">
+
+            @if(form.get('corso')?.errors?.['required']){
+            Il codice corso è obbligatorio.
+            }
+
+            @if(form.get('corso')?.errors?.['pattern']){
+            Formato valido: FG-C0012-00K
+            }
+
+        </p>
+        }
+
+        <div class="form-control">
+            <label for="password">Password</label>
+            <input type="password" id="password" formControlName="password" />
+        </div>
+        @if(
+        form.get('password')?.touched &&
+        form.get('password')?.invalid
+        ){
+        <p class="error">
+
+            @if(form.get('password')?.errors?.['required']){
+            Password obbligatoria.
+            }
+
+            @if(form.get('password')?.errors?.['pattern']){
+            Password non valida
+            }
+
+        </p>
+        }
+
+        <div class="form-control">
+            <label>
+                <input type="checkbox" formControlName="privacy" />
+                Accetto la privacy policy
+            </label>
+        </div>
+        @if(
+        form.get('privacy')?.touched &&
+        form.get('privacy')?.invalid
+        ){
+        <p class="error">
+            Devi accettare la privacy.
+        </p>
+        }
+
+
+
+        <button type="submit" class="btn-blue">
+            Registrati
+        </button>
+
+    </form>
+</div>

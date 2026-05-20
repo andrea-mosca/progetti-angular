@@ -1,0 +1,53 @@
+<main>
+    <section>
+        <h2>Film in evidenza</h2>
+        <app-lista-film [films]="filmEvidenza" (acquista)="apriModale($event)" [acquisti]="acquisti"></app-lista-film>
+
+    </section>
+    <section>
+        <h2>Film in lingua originale</h2>
+        <app-lista-film [films]="filmsLinguaOriginale" (acquista)="apriModale($event)"
+            [acquisti]="acquisti"></app-lista-film>
+
+    </section>
+    <section>
+        <h2>Cerca nel nostro database</h2>
+        <div class="sezione-filtro">
+            <div>
+                <label for="nome-film">Cerca un film</label>
+                <input id="nome-film" type="text" [(ngModel)]="cercaFilm">
+            </div>
+            <div>
+                <label for="genere">Scegli un genere</label>
+                <select name="genere" id="genere" [(ngModel)]="genereSelezionato">
+                    <option value="all">Tutti i generi</option>
+                    <option value="fantasy">Fantasy</option>
+                    <option value="drammatico">Drammatico</option>
+                    <option value="biografico">Biografico</option>
+                    <option value="fantascienza">Fantascienza</option>
+                    <option value="horror">Horror</option>
+                    <option value="commedia">Commedia</option>
+                    <option value="anime">Anime</option>
+                </select>
+            </div>
+            <div>
+                <label for="lingua">Scegli una lingua</label>
+                <select name="lingua" id="lingua" [(ngModel)]="linguaSelezionata">
+                    <option value="all">Tutte le lingue</option>
+                    <option value="en">Inglese</option>
+                    <option value="it">Italiano</option>
+                    <option value="ja">Giapponese</option>
+                    <option value="fr">Francese</option>
+                </select>
+            </div>
+
+        </div>
+
+        <app-lista-film [films]="filtraFilmNome" (acquista)="apriModale($event)" [acquisti]="acquisti"></app-lista-film>
+    </section>
+
+    @if (filmSelezionato){
+    <app-acquisto-modale [film]="filmSelezionato" (chiudi)="chiudiModale()"
+        (acquista)="confermaAcquisto($event)"></app-acquisto-modale>
+    }
+</main>

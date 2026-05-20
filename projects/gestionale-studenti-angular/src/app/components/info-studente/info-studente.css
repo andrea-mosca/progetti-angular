@@ -1,0 +1,11 @@
+.info-studente{
+    border: 1px dashed green;
+    background-color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+}
+
+.info-row{
+    display: flex;
+    justify-content: space-between;
+}

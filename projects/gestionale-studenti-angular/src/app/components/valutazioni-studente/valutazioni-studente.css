@@ -1,0 +1,20 @@
+.valutazioni-studente{
+    background-color: white;
+    padding: 0.5rem 1rem;
+    border: 1px dashed purple;
+    border-radius: 10px;
+
+}
+.valutazioni-row{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(224, 237, 241);
+    padding: 0.1rem 1rem;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+}
+.votazioni{
+    display: flex;
+    gap: 1rem;
+
+}

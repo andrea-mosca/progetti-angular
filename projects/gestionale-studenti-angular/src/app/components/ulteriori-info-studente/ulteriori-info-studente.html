@@ -1,0 +1,23 @@
+<div class="ulteriori-info-studente">
+    <h3>Ulteriori Informazioni</h3>
+    <p>Percentuale frequenza</p>
+    <p class="percentuale" [style]="studente.presenza | percentualeColore">{{studente.presenza}} %</p>
+    <div class="barra-container">
+        <div class="barra-percentuale" [applunghezzabarrapresenza]="studente.presenza"></div>
+    </div>
+    <div>
+        @if(studente.presenza>70){ <p>Studente proponibile per il colloquio</p>
+        }
+    </div>
+    <p>Note</p>
+    <p class="note-text" [class]="classNote">{{note}}</p>
+    <app-editing-note-studente (notaAggiornata)="aggiornaNota($event)"></app-editing-note-studente>
+    <div>
+        <h4>Storico modifiche</h4>
+        <div id="storico-modifiche">
+            @for(modifica of storicoModifiche; track modifica){
+            <p class="storico-row">{{modifica}}</p>
+            }
+        </div>
+    </div>
+</div>

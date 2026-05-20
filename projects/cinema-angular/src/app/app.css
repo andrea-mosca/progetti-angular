@@ -1,0 +1,21 @@
+nav{
+    background-color: brown;
+    margin-top: 0;
+}
+
+header{
+    background-color: red;
+    padding: 1rem;
+
+    
+}header h1{
+    text-align: center;
+    color: white;
+    
+}
+
+footer{
+    background-color: red;
+    padding: 1rem;
+    text-align: center;
+}

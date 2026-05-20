@@ -1,0 +1,29 @@
+.login-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+label{
+    font-weight: bolder;
+}
+.login-card{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid blue;
+    padding: 3rem;
+    background-color: white;
+    gap: 0.5rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    border-radius: 1rem;
+}
+p{
+    text-align: center;
+}
+.btn-registrazione{
+    color: black;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    border: 2px solid blue;
+}

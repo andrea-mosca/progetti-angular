@@ -1,0 +1,29 @@
+.container{
+ margin: 1rem 2rem;
+}
+.studenti-container{
+    display: grid;
+    gap: 2rem;
+}
+.studente-badge{
+    background-color: white;
+    padding: 1rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: all 0.25s ease;
+    cursor: pointer;
+    border-radius: 1rem;
+    border-left: 10px solid blue;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.studente-badge:hover {
+  transform: scale3d(1, 1.1 ,1);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.presenza{
+    margin-right: 2rem;
+    font-size: 3rem;
+}

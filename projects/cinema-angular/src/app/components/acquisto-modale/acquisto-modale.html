@@ -1,0 +1,20 @@
+@if (film){
+
+<div class="overlay">
+    <div class="modale">
+        <h3>{{film.titolo}}</h3>
+        <div>
+            <div class="form-control">
+                <label for="email">Inserisci la tua mail</label>
+                <input type="email" placeholder="Inserisci email" [(ngModel)]="email">
+            </div>
+
+            <button (click)="conferma()" class="btn acquista" [disabled]="!emailValida">
+                Conferma acquisto
+            </button>
+        </div>
+        <button (click)="chiudiModale()" class="btn">Chiudi</button>
+
+    </div>
+</div>
+}

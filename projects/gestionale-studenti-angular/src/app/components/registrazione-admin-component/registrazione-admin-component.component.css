@@ -1,0 +1,28 @@
+h2{
+    margin: 0;
+}
+.container-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid blue;
+    padding: 3rem;
+    background-color: white;
+    gap: 0.5rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    border-radius: 1rem;
+}
+.form-control{
+    display: flex;
+    flex-direction: column;
+}
+.error{
+    color: red;
+    margin: 0;
+    font-size: 0.9rem;
+}

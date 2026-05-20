@@ -1,0 +1,24 @@
+
+h2{
+    background-color: red;
+    width: fit-content;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+}
+main{
+    padding: 0 3rem;
+}
+section{
+    margin: 5rem 0;
+}
+label{
+    font-size: large;
+}
+.sezione-filtro{
+    margin: 1rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    
+}
+
