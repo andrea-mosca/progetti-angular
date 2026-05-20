@@ -1,4 +1,4 @@
-# 🎓 Student Dashboard – Angular
+# 🎓 Studenti Dashboard – Angular
 
 Applicazione SPA sviluppata in Angular che simula una dashboard per la gestione studenti con autenticazione, visualizzazione dati, valutazioni e gestione note.
 
